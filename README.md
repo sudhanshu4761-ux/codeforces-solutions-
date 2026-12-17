@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 11 | 8 |
+| 12 | 8 |
 
 ---
 
@@ -17,7 +17,7 @@
 - [graph matchings](#graph-matchings) (1)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (9)
-- [math](#math) (5)
+- [math](#math) (6)
 - [shortest paths](#shortest-paths) (1)
 - [strings](#strings) (2)
 
@@ -66,6 +66,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1A | [Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | [C++20 (GCC 13-64)](https://github.com/sudhanshu4761-ux/codeforces-solutions-/blob/HEAD/1/A%20-%20Theatre%20Square/solution.cpp) |
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/sudhanshu4761-ux/codeforces-solutions-/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 200B | [Drinks](https://codeforces.com/contest/200/problem/B) | 800 | [C++20 (GCC 13-64)](https://github.com/sudhanshu4761-ux/codeforces-solutions-/blob/HEAD/200/B%20-%20Drinks/solution.cpp) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/sudhanshu4761-ux/codeforces-solutions-/blob/HEAD/486/A%20-%20Calculating%20Function/solution.cpp) |
